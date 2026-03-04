@@ -1,0 +1,1 @@
+# ansible-collection-astra-linux
